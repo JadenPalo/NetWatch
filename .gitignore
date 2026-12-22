@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#Databases & Node
+*.db
+*.sqlite3
+node_modules/
